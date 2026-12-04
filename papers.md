@@ -3,6 +3,18 @@ layout: papers
 title: Papers
 slug: /papers
 items:
+  - title: "An area--dinv bijection for the $(q,t)$-Catalan polynomial"
+    arxiv: https://arxiv.org/abs/2612.06069
+    coauthor: Jineon Baek, Joonhyun La, and Hongseok Yang
+    journal: preprint
+    description: false
+
+  - title: "An elementary proof of the Garsia--Haiman formula for the $(q,t)$-Catalan polynomial"
+    arxiv: https://arxiv.org/abs/2612.06061
+    coauthor: Jineon Baek, Joonhyun La, and Hongseok Yang
+    journal: preprint
+    description: false
+
   - title: Coefficient lifting for skew divided differences and triple Schubert coefficients
     arxiv: https://arxiv.org/abs/2610.21053
     coauthor: false
