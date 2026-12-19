@@ -23,6 +23,9 @@
               {% if item.arxiv != false %}
               (<a href={{item.arxiv}}>arXiv</a>)
               {% endif %}
+              {% if item.github %}
+              (<a href="{{ item.github }}">GitHub</a>)
+              {% endif %}
               {% if item.coauthor != false %}
               <br> (with {{ item.coauthor }})
               {% endif %}

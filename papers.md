@@ -3,6 +3,13 @@ layout: papers
 title: Papers
 slug: /papers
 items:
+  - title: A counterexample to the Fomin–Kirillov nonnegativity conjecture
+    arxiv: false
+    github: https://github.com/ByungHakHwang/fomin-kirillov-counterexample
+    coauthor: false
+    journal: preprint
+    description: false
+
   - title: "An area--dinv bijection for the $(q,t)$-Catalan polynomial"
     arxiv: https://arxiv.org/abs/2612.06069
     coauthor: Jineon Baek, Joonhyun La, and Hongseok Yang

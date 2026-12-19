@@ -21,7 +21,7 @@ Personal homepage of Byung-Hak Hwang, served at <https://byunghakhwang.github.io
   and commit the updated `CV_Hwang.pdf`.
 - **Local preview**: `bundle install && bundle exec jekyll serve`.
 
-The site is deployed by GitHub Pages from the `branch1` branch.
+The site is deployed by GitHub Pages from the `main` branch.
 
 ## Credits
 
