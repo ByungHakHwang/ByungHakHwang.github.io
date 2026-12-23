@@ -24,6 +24,7 @@ items:
 
   - title: Coefficient lifting for skew divided differences and triple Schubert coefficients
     arxiv: https://arxiv.org/abs/2610.21053
+    github: https://github.com/ByungHakHwang/coefficient-lifting
     coauthor: false
     journal: preprint
     description: false
