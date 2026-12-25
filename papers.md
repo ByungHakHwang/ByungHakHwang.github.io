@@ -3,6 +3,12 @@ layout: papers
 title: Papers
 slug: /papers
 items:
+  - title: "Graded dimensions of Specht modules: formulas and coefficient properties"
+    arxiv: https://arxiv.org/abs/2612.40405
+    coauthor: Jihyeug Jang, Jaeseong Oh, and Se-jin Oh
+    journal: preprint
+    description: false
+
   - title: A counterexample to the Fomin–Kirillov nonnegativity conjecture
     arxiv: false
     github: https://github.com/ByungHakHwang/fomin-kirillov-counterexample
