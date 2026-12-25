@@ -13,7 +13,7 @@ items:
     arxiv: false
     github: https://github.com/ByungHakHwang/fomin-kirillov-counterexample
     coauthor: false
-    journal: preprint
+    journal: submitted.
     description: false
 
   - title: "An area--dinv bijection for the $(q,t)$-Catalan polynomial"
